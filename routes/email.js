@@ -5,4 +5,5 @@ const { sentToEmail } = require("../controllers/email");
 
 router.post('/sentemail',sentToEmail)
 
+
 module.exports = router
